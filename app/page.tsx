@@ -12,7 +12,7 @@ export default function Home() {
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6"
             style={{ background: 'rgba(201,168,76,0.12)', border: '1px solid rgba(201,168,76,0.3)' }}>
             <span style={{ color: 'var(--gold)', fontSize: '0.8rem', fontWeight: 600, letterSpacing: '0.1em' }}>
-              ADMISSION OPEN 2024
+              ADMISSION OPEN 2026
             </span>
           </div>
 
@@ -101,6 +101,13 @@ export default function Home() {
           ))}
         </div>
       </div>
-    </main>
+      {/* Footer */}
+      <footer className="border-t" style={{ borderColor: 'rgba(201,168,76,0.15)', background: 'rgba(20,28,48,0.5)' }}>
+        <div className="max-w-5xl mx-auto px-6 py-8 text-center">
+          <p style={{ color: 'rgba(250,247,240,0.6)', fontSize: '0.9rem' }}>
+            Made by <span style={{ color: 'var(--gold)', fontWeight: 600 }}>MITRASEN YADAV</span> — M.Tech CSE, NITH
+          </p>
+        </div>
+      </footer>    </main>
   )
 }
