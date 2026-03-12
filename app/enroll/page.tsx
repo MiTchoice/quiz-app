@@ -67,13 +67,13 @@ function EnrollContent() {
         {label}
       </label>
       {options ? (
-        <select className="input-field" value={(form as any)[k]} onChange={e => update(k, e.target.value)}
+        <select className="input-field" value={form[k as keyof typeof form]} onChange={e => update(k, e.target.value)}
           style={{ background: 'rgba(255,255,255,0.05)', border: `1px solid ${errors[k] ? '#ef4444' : 'rgba(201,168,76,0.25)'}` }}>
           <option value="">Select {label}</option>
           {options.map(o => <option key={o} value={o}>{o}</option>)}
         </select>
       ) : (
-        <input type={type} className="input-field" value={(form as any)[k]} placeholder={placeholder}
+        <input type={type} className="input-field" value={form[k as keyof typeof form]} placeholder={placeholder}
           onChange={e => update(k, e.target.value)}
           style={{ borderColor: errors[k] ? '#ef4444' : undefined }} />
       )}
